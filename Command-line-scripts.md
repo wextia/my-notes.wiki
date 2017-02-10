@@ -6,3 +6,4 @@
 * `tldr`: like `man` but actually useful
 * `cmatrix`: hacks
 * `gitmoji`: a tool to use emojis responibly in your commits. I like it.
+* `bashmarks`: bookmark a folder, then jump to it. Glorious.
