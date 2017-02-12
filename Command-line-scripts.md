@@ -1,4 +1,4 @@
-# Cool command line scripts i have installed and i may forget about
+# Cool command line programs i may forget about
 
 * `lolcat`: like `cat` but with colors. 100% recommended
 * `fortune`: random quotes on your terminal
@@ -7,3 +7,5 @@
 * `cmatrix`: hacks
 * `gitmoji`: a tool to use emojis responibly in your commits. I like it.
 * `bashmarks`: bookmark a folder, then jump to it. Glorious.
+* `whereis`: Dont know where some program is installed? Run `whereis program` and get a list of folders containing a reference (?¿) to the program. Very useful.
+* `rtv`: Reddit Terminal Viewer! Very nice CLI for reddit.
