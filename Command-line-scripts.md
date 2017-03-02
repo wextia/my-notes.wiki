@@ -9,3 +9,4 @@
 * `bashmarks`: bookmark a folder, then jump to it. Glorious.
 * `whereis`: Dont know where some program is installed? Run `whereis program` and get a list of folders containing a reference (?¿) to the program. Very useful.
 * `rtv`: Reddit Terminal Viewer! Very nice CLI for reddit.
+* `doc2pdf`: Converts .doc, .docx, .ppt, .pptx, etc. to .pdf. Very convenient.
