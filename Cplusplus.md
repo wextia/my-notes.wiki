@@ -5,3 +5,8 @@
 for (auto x:v)
   cout << x << endl;
 ```
+More efficient
+```
+for (auto& x:v)
+  cout << x << endl;
+```
